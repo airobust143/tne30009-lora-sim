@@ -40,10 +40,6 @@ The ratings are **illustrative**: the author produced them from six role perspec
 - Consensus requires every L and I IQR to be at most 1, and W of at least 0.7.
 - Countermeasures are scored by median effectiveness (E) times median relative cost (C, where 5 is cheapest).
 
-## Citation
-
-> [Your Name], "Rejoin simulation and Delphi analysis code for the TNE30009 LoRa mine case study," GitHub repository, 2026. [Online]. Available: https://github.com/[username]/tne30009-lora-sim
-
 ## Licence
 
 MIT; see `LICENSE`.
