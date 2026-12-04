@@ -1,0 +1,30 @@
+$ python rejoin_sim.py
+neighbour: 0/1000 reconnected within 2 h
+beacon   : 1000/1000 reconnected within 2 h; median 5.5 min, worst 12.4 min
+
+$ python delphi.py
+== round1  Kendall's W = 0.589  all L/I IQR <= 1: False  consensus: False
+R1: L=3.0 (IQR 0.75)  I=5.0 (IQR 0.75)  score med=12.0 IQR=3.75 mean=13.17
+R2: L=4.0 (IQR 0.75)  I=5.0 (IQR 0.00)  score med=18.0 IQR=4.75 mean=18.50
+R3: L=2.5 (IQR 1.75)  I=4.0 (IQR 0.00)  score med=10.0 IQR=8.50 mean=11.00
+R4: L=2.0 (IQR 0.00)  I=4.0 (IQR 0.75)  score med=7.0 IQR=2.00 mean=7.33
+R5: L=4.5 (IQR 1.00)  I=2.0 (IQR 0.75)  score med=10.0 IQR=3.00 mean=9.67
+== round2  Kendall's W = 0.786  all L/I IQR <= 1: True  consensus: True
+R1: L=3.0 (IQR 0.00)  I=5.0 (IQR 0.00)  score med=15.0 IQR=2.25 mean=14.50
+R2: L=4.0 (IQR 0.00)  I=5.0 (IQR 0.00)  score med=20.0 IQR=3.00 mean=19.33
+R3: L=3.0 (IQR 0.75)  I=4.0 (IQR 0.00)  score med=12.0 IQR=3.00 mean=11.17
+R4: L=2.0 (IQR 0.00)  I=4.0 (IQR 0.00)  score med=8.0 IQR=0.00 mean=8.33
+R5: L=5.0 (IQR 0.75)  I=2.0 (IQR 0.00)  score med=10.0 IQR=1.50 mean=9.33
+Final ranking: ['R2', 'R1', 'R3', 'R5', 'R4']
+== Countermeasures (median E x median C)
+AES-128-CCM          E=4 C=4 ExC=16
+Ascon-AEAD128        E=4 C=3 ExC=12
+ECDSA P-256          E=5 C=2 ExC=10
+AES-128-GCM          E=2 C=4 ExC=8
+muTESLA              E=2 C=3 ExC=6
+RF fingerprint       E=2 C=3 ExC=6
+Fallback channels    E=4 C=4 ExC=16
+VHF voice            E=3 C=5 ExC=15
+Overlapping relays   E=4 C=3 ExC=12
+Higher SF            E=2 C=3 ExC=6
+LR-FHSS              E=3 C=2 ExC=6
